@@ -1,0 +1,28 @@
+SITE DA EPIC (grátis)  —  passo a passo
+=======================================
+Objetivo: ter um domínio TEU (elementais.is-cool.dev) para a Epic verificar, SEM mexer na aplicação atual
+(a aplicação continua em kingdrakone.github.io/elemental-tracker, por isso ninguém perde dados nem sessões).
+
+PASSO 1 - Repositório do site
+  - No GitHub (conta KingDrakone) cria um repositório PÚBLICO novo chamado:  elementais-site
+  - Carrega para lá os ficheiros index.html e CNAME desta pasta (Add file > Upload files).
+  - Settings > Pages > Source: "Deploy from a branch" > main / (root) > Save.
+
+PASSO 2 - Pedir o subdomínio grátis
+  - Abre https://github.com/open-domains/register  (lê o README: o formato pode ter mudado).
+  - Faz "Fork" e, na pasta domains, adiciona o ficheiro registo/elementais.is-cool.dev.json desta pasta
+    (muda o email para o teu). Abre um Pull Request. Espera a aprovação (pode demorar).
+  - Se o is-cool.dev não estiver disponível, escolhe outro dos que o README lista (is-local.org, is-not-a.dev...)
+    e muda "domain" e o nome do ficheiro e do CNAME.
+
+PASSO 3 - Quando aprovado
+  - Settings > Pages do repositório elementais-site > Custom domain: elementais.is-cool.dev > Save
+    e marca "Enforce HTTPS" quando ficar disponível.
+
+PASSO 4 - Epic Developer Portal
+  - "Adicionar domínio": https://elementais.is-cool.dev
+  - A Epic dá-te um segredo para um registo TXT. Diz-me o valor do TXT (NÃO é secreto de forma perigosa; é só
+    o código de verificação do domínio) e eu preparo a atualização do ficheiro de registo (campo "TXT").
+  - Na revisão de marca, descreve a app como no index.html. A página já explica o login e a privacidade.
+
+Depois disto voltamos a ligar a Epic ao Worker (ver doacoes/EPIC-LEIA-ME.txt).
